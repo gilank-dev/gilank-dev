@@ -3,8 +3,9 @@
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=AWS+Certified+AI+Practitioner;AI-Native+Software+Engineer;Prompt+Engineering+%26+Agentic+Systems;Cloud+Infrastructure+%26+Networking" alt="Typing SVG" />
   </p>
-  <p><strong>AWS Certified AI Practitioner &bull; AI-Native Software Engineer &bull; Full-Stack, Local LLMs &amp; Systems</strong></p>
-  <p>Building multi-tenant SaaS apps, AI agent workflows, Rust desktop tools, and Linux/Proxmox infrastructure in Tangerang Selatan, Indonesia.</p>
+  <p>
+    I am an AWS Certified AI Practitioner and Computer &amp; Network Engineering (TJKT) student based in Tangerang Selatan, Indonesia. I build across the full stack, from multi-tenant SaaS web platforms and security auditing tools to autonomous AI agent workflows, quantized local LLM inference, ultra-low-RAM Rust desktop apps, and self-hosted Linux/Proxmox server infrastructure.
+  </p>
 
   <p>
     <img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified AI Practitioner" />
