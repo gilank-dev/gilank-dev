@@ -4,7 +4,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=AWS+Certified+AI+Practitioner;AI-Native+Software+Engineer;Prompt+Engineering+%26+Agentic+Systems;Cloud+Infrastructure+%26+Networking" alt="Typing SVG" />
   </p>
   <p><strong>AWS Certified AI Practitioner &bull; AI-Native Software Engineer &bull; Full-Stack, Local LLMs &amp; Systems</strong></p>
-  <p>Architecting multi-tenant SaaS platforms, autonomous AI agent workflows, ultra-low-RAM Rust desktop apps, and Linux/Proxmox infrastructure from Tangerang Selatan, Indonesia.</p>
+  <p>Building multi-tenant SaaS apps, AI agent workflows, Rust desktop tools, and Linux/Proxmox infrastructure in Tangerang Selatan, Indonesia.</p>
 
   <p>
     <img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified AI Practitioner" />
@@ -37,8 +37,8 @@
 
 ### Certifications &amp; Credentials
 
-* **AWS Certified AI Practitioner** — Validated foundation in AI, Machine Learning, Generative AI, foundation models, and responsible AI on AWS.
-* **GitHub Student Developer** — Verified Computer &amp; Network Engineering (TJKT) student at **SMKN 6 Kota Tangerang Selatan**.
+* **AWS Certified AI Practitioner**: Certified in AI, ML, Generative AI, and foundation models on AWS.
+* **GitHub Student Developer**: Verified TJKT student at **SMKN 6 Kota Tangerang Selatan**.
 
 <br />
 
