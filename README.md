@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3178c6&height=180&section=header&text=M.%20Gilank%20Putra%20Ramadhan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=AI-Native%20Software%20Engineer%20%7C%20Full-Stack%20Web,%20Local%20LLMs%20%26%20Systems&descAlignY=58&descSize=15" width="100%" alt="M. Gilank Putra Ramadhan Banner" />
+  <img src="./banner.svg" width="100%" alt="M. Gilank Putra Ramadhan Banner" />
 
   <br />
 
@@ -172,4 +172,4 @@
   </table>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178c6,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+<img src="./footer.svg" width="100%" alt="Footer Wave" />
