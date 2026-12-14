@@ -1,7 +1,9 @@
 <div align="center">
-  <h1>M. Gilank Putra Ramadhan</h1>
-  <p><strong>AI-Native Software Engineer &bull; Full-Stack Web, Local LLMs &amp; Systems</strong></p>
-  <p>Architecting multi-tenant SaaS platforms, autonomous agent workflows, and ultra-low-RAM Rust &amp; web systems from Tangerang Selatan, Indonesia.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3178c6&height=180&section=header&text=M.%20Gilank%20Putra%20Ramadhan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=AI-Native%20Software%20Engineer%20%7C%20Full-Stack%20Web,%20Local%20LLMs%20%26%20Systems&descAlignY=58&descSize=15" width="100%" alt="M. Gilank Putra Ramadhan Banner" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=AI-Native+Software+Engineer;Full-Stack+Web+%26+Multi-Tenant+SaaS;Local+LLMs+%26+Autonomous+Agent+Workflows;Ultra-Low-RAM+Rust+%26+Real-Time+Telemetry" alt="Typing SVG" />
 
   <p>
     <a href="https://lankdev.my.id" target="_blank">
@@ -13,14 +15,26 @@
     </a>
     &nbsp;
     <img src="https://img.shields.io/badge/Location-Tangerang_Selatan,_ID-4A5568?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+    &nbsp;
+    <img src="https://komarev.com/ghpvc/?username=gilank-dev&style=for-the-badge&color=0EA5E9" alt="Profile Views" />
   </p>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilank-dev/gilank-dev/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gilank-dev/gilank-dev/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/gilank-dev/gilank-dev/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 <br />
 
 ---
 
-### Tech Stack &amp; Ecosystem
+### Tech Stack &amp; AI Ecosystem
 
 <div align="center">
   <p>
@@ -157,3 +171,5 @@
     </tr>
   </table>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178c6,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
