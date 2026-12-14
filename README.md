@@ -1,5 +1,8 @@
 <div align="center">
   <h1>M. Gilank Putra Ramadhan</h1>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=AWS+Certified+AI+Practitioner;AI-Native+Software+Engineer;Prompt+Engineering+%26+Agentic+Systems;Cloud+Infrastructure+%26+Networking" alt="Typing SVG" />
+  </p>
   <p><strong>AWS Certified AI Practitioner &bull; AI-Native Software Engineer &bull; Full-Stack, Local LLMs &amp; Systems</strong></p>
   <p>Architecting multi-tenant SaaS platforms, autonomous AI agent workflows, ultra-low-RAM Rust desktop apps, and Linux/Proxmox infrastructure from Tangerang Selatan, Indonesia.</p>
 
