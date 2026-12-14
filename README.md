@@ -6,6 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=AI-Native+Software+Engineer;Full-Stack+Web+%26+Multi-Tenant+SaaS;Local+LLMs+%26+Autonomous+Agent+Workflows;Ultra-Low-RAM+Rust+%26+Real-Time+Telemetry" alt="Typing SVG" />
 
   <p>
+    <img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified AI Practitioner" />
+    &nbsp;
     <a href="https://lankdev.my.id" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-lankdev.my.id-3178C6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" />
     </a>
