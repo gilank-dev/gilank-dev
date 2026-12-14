@@ -1,9 +1,7 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="M. Gilank Putra Ramadhan Banner" />
-
-  <br />
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=AI-Native+Software+Engineer;Full-Stack+Web+%26+Multi-Tenant+SaaS;Local+LLMs+%26+Autonomous+Agent+Workflows;Ultra-Low-RAM+Rust+%26+Real-Time+Telemetry" alt="Typing SVG" />
+  <h1>M. Gilank Putra Ramadhan</h1>
+  <p><strong>AWS Certified AI Practitioner &bull; AI-Native Software Engineer &bull; Full-Stack, Local LLMs &amp; Systems</strong></p>
+  <p>Architecting multi-tenant SaaS platforms, autonomous AI agent workflows, ultra-low-RAM Rust desktop apps, and Linux/Proxmox infrastructure from Tangerang Selatan, Indonesia.</p>
 
   <p>
     <img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified AI Practitioner" />
@@ -15,8 +13,6 @@
     <a href="mailto:gilankdev@gmail.com">
       <img src="https://img.shields.io/badge/Email-gilankdev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    &nbsp;
-    <img src="https://img.shields.io/badge/Location-Tangerang_Selatan,_ID-4A5568?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
     &nbsp;
     <img src="https://komarev.com/ghpvc/?username=gilank-dev&style=for-the-badge&color=0EA5E9" alt="Profile Views" />
   </p>
@@ -36,7 +32,16 @@
 
 ---
 
-### Tech Stack &amp; AI Ecosystem
+### Certifications &amp; Credentials
+
+* **AWS Certified AI Practitioner** — Validated foundation in AI, Machine Learning, Generative AI, foundation models, and responsible AI on AWS.
+* **GitHub Student Developer** — Verified Computer &amp; Network Engineering (TJKT) student at **SMKN 6 Kota Tangerang Selatan**.
+
+<br />
+
+---
+
+### Full Tech Stack &amp; Infrastructure Arsenal
 
 <div align="center">
   <p>
@@ -46,17 +51,25 @@
   </p>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=rust,python,cpp,linux,ubuntu,debian,bash,docker,nginx,cloudflare,git,github,vercel&theme=dark" alt="Systems and DevOps Stack" />
+      <img src="https://skillicons.dev/icons?i=rust,python,cpp,arduino,linux,ubuntu,debian,bash,docker,nginx,cloudflare,git,github,vercel&theme=dark" alt="Systems, IoT and DevOps Stack" />
     </a>
   </p>
   <p>
+    <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
     <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
     <img src="https://img.shields.io/badge/llama.cpp-0468D7?style=for-the-badge&logo=meta&logoColor=white" alt="llama.cpp" />
+    <img src="https://img.shields.io/badge/LM_Studio-5865F2?style=for-the-badge&logo=huggingface&logoColor=white" alt="LM Studio" />
     <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
     <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google&logoColor=white" alt="Gemini API" />
+    <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  </p>
+  <p>
     <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
     <img src="https://img.shields.io/badge/MCP_Protocol-181717?style=for-the-badge&logo=json&logoColor=white" alt="Model Context Protocol" />
     <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+    <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE" />
+    <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
+    <img src="https://img.shields.io/badge/ESP32_%2F_IoT-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32 IoT" />
   </p>
 </div>
 
@@ -64,12 +77,12 @@
 
 ---
 
-### What I Build
+### Core Engineering Pillars
 
 * **Full-Stack &amp; Multi-Tenant SaaS:** Production web platforms built with Next.js, React, TypeScript, PostgreSQL, Supabase (RLS), Firebase, and Redis.
-* **Autonomous AI Agents &amp; Local LLMs:** Multi-agent orchestration, MCP toolchains, and local/quantized model inference using Ollama, llama.cpp, and Transformers.
-* **High-Performance Systems &amp; Telemetry:** Low-overhead Rust desktop apps, real-time WebSocket HUDs, and automated security auditing tooling.
-* **Linux VPS &amp; Cloud Infrastructure:** Debian/Ubuntu bare-metal &amp; Proxmox environments, Nginx reverse proxies, Docker sandboxes, and Cloudflare networking.
+* **AI Agents &amp; Local LLM Inference:** Multi-agent orchestration, MCP toolchains, and quantized 32B/local model inference (`Ollama`, `llama.cpp`, `bitsandbytes` 4-bit NF4).
+* **High-Performance Systems &amp; Security:** Ultra-low-RAM Rust desktop applications, real-time UDP/WebSocket telemetry HUDs, and pre-deployment DevSecOps auditing.
+* **Networking, IoT &amp; Bare-Metal Infrastructure:** Proxmox VE virtualization, Debian/Ubuntu VPS nodes, MikroTik routing, Nginx reverse proxies, Cloudflare, and ESP32/Arduino hardware.
 
 <br />
 
@@ -140,6 +153,21 @@
   </tr>
 </table>
 
+<details>
+<summary><strong>More Built Projects (AI Inference, E-Commerce, EdTech &amp; Tools)</strong></summary>
+<br />
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [**32B Full-GPU Inference**](https://github.com/gilank-dev/nosencoredmodel1) | Python, Transformers, NF4 | 32B LLM inference across dual NVIDIA T4 GPUs (32 GB VRAM) with zero CPU offloading |
+| [**NUSA-BENCH**](https://github.com/gilank-dev/NUSA-BENCH) | React, Node.js, Express, PostgreSQL | Full-stack agency platform with Bento Grid showcase, project estimator &amp; cognitive benchmark |
+| [**Safthoo**](https://github.com/gilank-dev/Safthoo) | Next.js, TypeScript, Tailwind | Serverless B2C e-commerce platform for footwear &amp; apparel |
+| [**Bearly-AI**](https://github.com/gilank-dev/Bearly-AI) &amp; [**Admin**](https://github.com/gilank-dev/Admin-panel-Bearly) | Next.js, TypeScript | Conversational AI playground and workflow admin dashboard |
+| [**Kawan BK**](https://github.com/gilank-dev/kawan-bk) | React, Vite, Supabase | School counseling and student support web platform |
+| [**Repeat-**](https://github.com/gilank-dev/Repeat-) &amp; [**Groupify**](https://github.com/gilank-dev/Groupify) | Next.js, JavaScript | Minimalist habit tracker and randomized team delegation tool |
+
+</details>
+
 <br />
 
 ---
@@ -173,5 +201,3 @@
     </tr>
   </table>
 </div>
-
-<img src="./footer.svg" width="100%" alt="Footer Wave" />
