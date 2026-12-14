@@ -4,7 +4,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=AWS+Certified+AI+Practitioner;AI-Native+Software+Engineer;Prompt+Engineering+%26+Agentic+Systems;Cloud+Infrastructure+%26+Networking" alt="Typing SVG" />
   </p>
   <p>
-    I am an AWS Certified AI Practitioner and Computer &amp; Network Engineering (TJKT) student in Tangerang Selatan, Indonesia. I like building practical software end to end, from multi-tenant SaaS products and security auditors to local LLM runners, autonomous agent workflows, low-RAM Rust desktop tools, and self-hosted Linux servers on Proxmox.
+    I'm an AWS Certified AI Practitioner and Computer &amp; Network Engineering (TJKT) student in Tangerang Selatan, Indonesia. I build practical software, including multitenant SaaS products, security auditors, local LLM runners, and autonomous agent workflows. I also make lightweight desktop tools and run my own home servers.
   </p>
 
   <p>
@@ -85,10 +85,10 @@
 
 ### What I Work On
 
-* **Full-Stack Web &amp; Multi-Tenant SaaS**: Building production web apps with Next.js, React, TypeScript, PostgreSQL, Supabase (RLS), Firebase, and Redis.
-* **AI Agents &amp; Local LLMs**: Designing prompt workflows, MCP toolchains, and quantized 32B/local model inference via Ollama, llama.cpp, and Transformers.
-* **Systems &amp; App Security**: Writing low-overhead Rust desktop apps, real-time UDP/WebSocket telemetry HUDs, and pre-deployment security scanners.
-* **Cloud, Networking &amp; IoT**: Running Proxmox VE nodes, Debian/Ubuntu VPS environments, MikroTik routing, Nginx, Cloudflare, and ESP32/Arduino hardware.
+* **Multitenant SaaS &amp; Web Apps**: Building practical web applications and cloud-backed software products.
+* **AI Agents &amp; Local LLMs**: Developing local LLM runners, prompt systems, and autonomous agent workflows.
+* **Security &amp; Desktop Tools**: Creating security auditors and lightweight desktop utilities.
+* **Home Servers &amp; Networking**: Managing self-hosted home servers, Linux environments, and network infrastructure.
 
 <br />
 
