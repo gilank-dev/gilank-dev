@@ -35,10 +35,14 @@
 
 ---
 
-### Certifications &amp; Credentials
+### Certifications, Awards &amp; Credentials
 
-* **AWS Certified AI Practitioner**: Certified in AI, ML, Generative AI, and foundation models on AWS.
-* **GitHub Student Developer**: Verified TJKT student at **SMKN 6 Kota Tangerang Selatan**.
+* **AWS Certified AI Practitioner**: Validated foundation in AI, Machine Learning, Generative AI, and foundation models on AWS.
+* **Finalis Ekshibisi Kompetisi Kecerdasan Artifisial (EKKA) 2026**: National AI competition finalist by Puspresnas (Kemendikdasmen) &amp; Cakrawala University.
+* **Generative AI Essentials on AWS**: Completed AWS Generative AI technical training (Nov 2026).
+* **Cisco Networking Academy**: Certified in *Introduction to Cybersecurity*, *Introduction to Modern AI*, and *Networking Basics*.
+* **GitHub Student Developer**: Verified TJKT student at SMKN 6 Kota Tangerang Selatan.
+* **Additional Credentials**: *AI Learning Modules for Youth* (15 modules), *Workshop Cyber Security: Praktik Dasar Ethical Hacking* (ITTS x BimaKara), and *JuaraVibeCoding* (`JVC2605-E6GX-RJYM`).
 
 <br />
 
