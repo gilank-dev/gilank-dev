@@ -4,7 +4,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=AWS+Certified+AI+Practitioner;AI-Native+Software+Engineer;Prompt+Engineering+%26+Agentic+Systems;Cloud+Infrastructure+%26+Networking" alt="Typing SVG" />
   </p>
   <p>
-    I am an AWS Certified AI Practitioner and Computer &amp; Network Engineering (TJKT) student based in Tangerang Selatan, Indonesia. I build across the full stack, from multi-tenant SaaS web platforms and security auditing tools to autonomous AI agent workflows, quantized local LLM inference, ultra-low-RAM Rust desktop apps, and self-hosted Linux/Proxmox server infrastructure.
+    I am an AWS Certified AI Practitioner and Computer &amp; Network Engineering (TJKT) student in Tangerang Selatan, Indonesia. I like building practical software end to end, from multi-tenant SaaS products and security auditors to local LLM runners, autonomous agent workflows, low-RAM Rust desktop tools, and self-hosted Linux servers on Proxmox.
   </p>
 
   <p>
@@ -38,7 +38,7 @@
 
 ### Certifications &amp; Credentials
 
-* **AWS Certified AI Practitioner**: Industry-recognized AWS certification covering AI, Machine Learning, Generative AI, and foundation models.
+* **AWS Certified AI Practitioner**: Certified by AWS in AI, Machine Learning, Generative AI, and foundation models.
 * **Generative AI Essentials on AWS**: Completed AWS technical training on Generative AI architecture and deployment.
 * **Cisco Networking Academy**: Certified in *Introduction to Cybersecurity*, *Introduction to Modern AI*, and *Networking Basics*.
 * **GitHub Student Developer**: Verified academic developer status under GitHub Education.
@@ -83,12 +83,12 @@
 
 ---
 
-### Core Engineering Pillars
+### What I Work On
 
-* **Full-Stack &amp; Multi-Tenant SaaS:** Production web platforms built with Next.js, React, TypeScript, PostgreSQL, Supabase (RLS), Firebase, and Redis.
-* **AI Agents &amp; Local LLM Inference:** Multi-agent orchestration, MCP toolchains, and quantized 32B/local model inference (`Ollama`, `llama.cpp`, `bitsandbytes` 4-bit NF4).
-* **High-Performance Systems &amp; Security:** Ultra-low-RAM Rust desktop applications, real-time UDP/WebSocket telemetry HUDs, and pre-deployment DevSecOps auditing.
-* **Networking, IoT &amp; Bare-Metal Infrastructure:** Proxmox VE virtualization, Debian/Ubuntu VPS nodes, MikroTik routing, Nginx reverse proxies, Cloudflare, and ESP32/Arduino hardware.
+* **Full-Stack Web &amp; Multi-Tenant SaaS**: Building production web apps with Next.js, React, TypeScript, PostgreSQL, Supabase (RLS), Firebase, and Redis.
+* **AI Agents &amp; Local LLMs**: Designing prompt workflows, MCP toolchains, and quantized 32B/local model inference via Ollama, llama.cpp, and Transformers.
+* **Systems &amp; App Security**: Writing low-overhead Rust desktop apps, real-time UDP/WebSocket telemetry HUDs, and pre-deployment security scanners.
+* **Cloud, Networking &amp; IoT**: Running Proxmox VE nodes, Debian/Ubuntu VPS environments, MikroTik routing, Nginx, Cloudflare, and ESP32/Arduino hardware.
 
 <br />
 
@@ -100,7 +100,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/gilank-dev/F1-2020-PitWall">F1 2020 PitWall</a></h4>
-      <p>Ultra-low-RAM Rust F1 2020 AI Race Engineer desktop app with real-time UDP telemetry parsing and a live WebSocket Pit-Wall HUD.</p>
+      <p>Low-RAM Rust F1 2020 race engineer desktop app that parses live UDP telemetry and streams a real-time WebSocket pit-wall HUD.</p>
       <p>
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
         <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
@@ -109,7 +109,7 @@
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/gilank-dev/shipsafe">ShipSafe</a></h4>
-      <p>Pre-deployment security auditor for modern web apps and AI-generated codebases, catching misconfigurations and leaked secrets before launch.</p>
+      <p>Pre-deployment security auditor for web apps and AI-generated codebases that flags misconfigurations and exposed secrets before release.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -120,7 +120,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/gilank-dev/APEX">APEX: Operations Control</a></h4>
-      <p>Multi-tenant HR and enterprise operations platform featuring geofenced attendance tracking, real-time mapping, and Kanban execution.</p>
+      <p>Multi-tenant HR and operations platform with geofenced attendance, live maps, and Kanban task tracking.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
@@ -129,7 +129,7 @@
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/gilank-dev/albird-maps">Albird Maps</a></h4>
-      <p>AI-powered Android navigation agent built for Tech League 2026 to optimize multi-stop errands along your route without running late.</p>
+      <p>AI navigation agent for Android built for Tech League 2026 to plan multi-stop detours along your route without making you late.</p>
       <p>
         <img src="https://img.shields.io/badge/AI_Agent-7928CA?style=flat-square" alt="AI Agent" />
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
@@ -140,7 +140,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/gilank-dev/garda-lokal">GARDA-LOKAL (PAI)</a></h4>
-      <p>National incident reporting and AI intelligence monorepo combining a Next.js web app, Supabase SQL triggers, and dedicated VPS workers.</p>
+      <p>Incident reporting and intelligence monorepo combining a Next.js frontend, Supabase SQL triggers, and background VPS workers.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
@@ -149,7 +149,7 @@
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/gilank-dev/SLATE-ABSENSI">SLATE-ABSENSI</a></h4>
-      <p>QR-based attendance and operations tracking platform backed by Firebase Firestore, security rules, and real-time dashboards.</p>
+      <p>QR attendance and operations tracking web app backed by Firebase Firestore, security rules, and live dashboards.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
